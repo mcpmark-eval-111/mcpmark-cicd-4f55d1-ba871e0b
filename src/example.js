@@ -1,13 +1,9 @@
-// This file intentionally contains linting violations
-// to demonstrate the ESLint workflow
+// Example file demonstrating compliance with the ESLint rules
 
-const unusedVariable = "I am not used anywhere"
-var message = "Hello, world!"
+const message = 'Hello, world!';
 
 function greet(name) {
-    console.log("Greeting: " + name)
-    const unusedInner = 42
-    return "Hi " + name
+  return message + ' ' + name;
 }
 
-greet("Alice")
+greet('Developer');
