@@ -1,12 +1,13 @@
-// Example file with intentional linting violations
+// This file intentionally contains linting violations
+// to demonstrate the ESLint workflow
 
-var unusedVariable = "this variable is never used"
-const message = "Hello, world!"
+const unusedVariable = "I am not used anywhere"
+var message = "Hello, world!"
 
 function greet(name) {
-    var greeting = "Hi there"
     console.log("Greeting: " + name)
-    return "Hello " + name
+    const unusedInner = 42
+    return "Hi " + name
 }
 
-greet("Developer")
+greet("Alice")
